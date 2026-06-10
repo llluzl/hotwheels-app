@@ -1,0 +1,91 @@
+body {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+.hero-banner {
+    background-image: url('/image.png');
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+}
+
+
+.navbar {
+    background: linear-gradient(90deg, #ff0000, #ff9900);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+.resumen-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resumen-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(255, 165, 0, 0.7);
+}
+
+
+.vehicle-card img {
+    transition: transform 0.3s ease;
+}
+
+.vehicle-card img:hover {
+    transform: scale(1.05);
+}
+
+.vehicle-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.vehicle-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(255, 165, 0, 0.7);
+}
+
+.hotwheels-navbar {
+    background: linear-gradient(90deg, #ff0000, #ff6600, #ffcc00);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+.nav-link.active {
+    font-weight: bold;
+    text-decoration: underline;
+    color: #fff !important;
+}
+
+.circular-chart {
+    display: block;
+    margin: 10px auto;
+    max-width: 80%;
+    max-height: 250px;
+}
+
+.circle-bg {
+    fill: none;
+    stroke: #eee;
+    stroke-width: 3.8;
+}
+
+.circle {
+    fill: none;
+    stroke-width: 2.8;
+    stroke-linecap: round;
+    stroke: #ff6600;
+    animation: progress 1s ease-out forwards;
+}
+
+.percentage {
+    fill: #fff;
+    font-size: 0.5em;
+    text-anchor: middle;
+}
+
+@keyframes progress {
+    0% {
+        stroke-dasharray: 0 100;
+    }
+}
